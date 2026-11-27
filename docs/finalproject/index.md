@@ -187,3 +187,106 @@ After cutting the bars, I will test their fit to ensure they slide into the base
 https://github.com/user-attachments/assets/046c3d3e-090f-4d60-8dd3-3d0c0af2cda9
 
 ## Part 2
+
+Feedback worksheet: 
+<img width="4284" height="5712" alt="IMG_2088" src="https://github.com/user-attachments/assets/bf34b90e-57cd-4972-9778-83d7f424f17c" />
+
+<img width="3024" height="4032" alt="IMG_2089" src="https://github.com/user-attachments/assets/819ede29-b271-4a26-a006-ff27d919090b" />
+
+<img width="3024" height="4032" alt="IMG_2086" src="https://github.com/user-attachments/assets/da95b19c-38a2-4406-9799-f64da92903da" />
+
+<img width="3024" height="4032" alt="IMG_2087" src="https://github.com/user-attachments/assets/f61b3a79-e3ca-4372-a09d-6444355d9cdf" />
+
+## Design Improvements Based on Peer Feedback:
+
+I used the feedback from my peers to make two improvements to my design. First, I reduced the diameter of the holes to improve the fit of the jewelry components. Second, I moved the necklace and bracelet holders from the sides to the back of the structure. This change makes the part easier to orient and manufacture using the FDM 3D printer while maintaining the functionality of the holders. I also made a small holder for the small card that I printed my sisters innitals on it for some estetic changes:
+
+Parametrically designed/ Relation:
+
+<img width="1354" height="1464" alt="image" src="https://github.com/user-attachments/assets/bec65960-2048-449c-a73e-9422d28c6679" />
+
+CAD process and Final CAD:
+
+First I made the base that the part is gonna stand on:
+
+<img width="690" height="790" alt="image" src="https://github.com/user-attachments/assets/8615d791-4721-45f1-aa37-53669d5efb2f" />
+
+Then Extruded it just a bit:
+
+<img width="482" height="654" alt="image" src="https://github.com/user-attachments/assets/4d49644b-b387-4e68-854e-f762015ab739" />
+
+I noticed I didnt need the entire base so I cut a section out so that you can store things underneath it:
+
+<img width="578" height="704" alt="image" src="https://github.com/user-attachments/assets/6f6b4d58-a9c6-46ee-b1ce-9341c9b93aea" />
+
+<img width="484" height="662" alt="image" src="https://github.com/user-attachments/assets/0c605692-947e-4058-b368-4b99aad35369" />
+
+Made the holder for the innital card:
+
+<img width="752" height="498" alt="image" src="https://github.com/user-attachments/assets/07f757ac-44bf-4016-9393-59abc106e42b" />
+
+Then added rounds so that the edges were not sharp:
+
+<img width="760" height="502" alt="Screenshot 2026-11-26 201141" src="https://github.com/user-attachments/assets/28bff7c7-fc92-4dc7-a751-f1a7234b66ef" />
+
+<img width="778" height="572" alt="Screenshot 2026-11-26 201123" src="https://github.com/user-attachments/assets/e882b483-e3a0-4529-9f57-27b461334c59" />
+
+Made all sketches for the beams of the earring holders: 
+
+<img width="1152" height="774" alt="Screenshot 2026-11-26 201323" src="https://github.com/user-attachments/assets/282ceaa7-3361-423a-9136-3ddce6943314" />
+
+<img width="1114" height="742" alt="Screenshot 2026-11-26 201310" src="https://github.com/user-attachments/assets/9a4a0e73-6ad7-4fa7-bb62-df8704acd816" />
+
+<img width="868" height="552" alt="Screenshot 2026-11-26 201241" src="https://github.com/user-attachments/assets/50033a45-79be-4433-8bfc-f7b66889cb3d" />
+
+Then extruded the beams and added the lips:
+
+<img width="1066" height="702" alt="Screenshot 2026-11-26 201625" src="https://github.com/user-attachments/assets/2d4c2d80-c346-414d-af8d-e1a80f3d3263" />
+
+<img width="1178" height="714" alt="Screenshot 2026-11-26 201607" src="https://github.com/user-attachments/assets/5305af33-2506-4a7d-8156-85810c80f676" />
+
+<img width="1064" height="732" alt="Screenshot 2026-11-26 201549" src="https://github.com/user-attachments/assets/07bb4779-4290-4848-a063-22de040070a9" />
+
+<img width="1304" height="882" alt="Screenshot 2026-11-26 201529" src="https://github.com/user-attachments/assets/5f6b6b4c-ebda-40f5-8925-34c06af7b1bc" />
+
+<img width="1122" height="780" alt="Screenshot 2026-11-26 201502" src="https://github.com/user-attachments/assets/c0d4e8e4-8805-421e-97b2-2966ce2aa6b1" />
+
+<img width="1292" height="788" alt="Screenshot 2026-11-26 201426" src="https://github.com/user-attachments/assets/50cc487c-2cf4-4064-b975-fac896f1d472" />
+
+Added some supports:
+
+<img width="1022" height="400" alt="image" src="https://github.com/user-attachments/assets/a90b8a5d-baf8-4867-abeb-896d2903d102" />
+
+Added the back beams for necklaces and bracelets:
+<img width="894" height="310" alt="Screenshot 2026-11-26 201828" src="https://github.com/user-attachments/assets/9d1c07e5-594b-4cd9-bd39-410feccff192" />
+
+<img width="1018" height="434" alt="Screenshot 2026-11-26 201839" src="https://github.com/user-attachments/assets/e35b9b8e-fb30-4eed-b117-4129e4ee4ae5" />
+
+<img width="1008" height="346" alt="Screenshot 2026-11-26 201848" src="https://github.com/user-attachments/assets/f93df329-4394-4764-a065-796e566c7c02" />
+
+<img width="1142" height="226" alt="Screenshot 2026-11-26 201857" src="https://github.com/user-attachments/assets/7f9cfe62-63b8-4296-bb47-e163d24bd81c" />
+
+Rounded the rest of the part so the sharp edges were cleaned up as much as I could: 
+
+<img width="640" height="440" alt="Screenshot 2026-11-26 202135" src="https://github.com/user-attachments/assets/f4bd71d1-ed5c-402b-b7ff-d9c25af901c9" />
+
+<img width="582" height="558" alt="Screenshot 2026-11-26 202125" src="https://github.com/user-attachments/assets/6cfb1b50-0b58-4b14-bf5d-f1fab50d9c0c" />
+
+<img width="628" height="420" alt="Screenshot 2026-11-26 202113" src="https://github.com/user-attachments/assets/b6178091-a59c-41c5-b0a7-b3d9cb6d2e9f" />
+
+<img width="740" height="258" alt="Screenshot 2026-11-26 202102" src="https://github.com/user-attachments/assets/bab31bd3-49be-43bf-a7be-6996e21019a5" />
+
+Final Part: 
+
+<img width="1440" height="958" alt="image" src="https://github.com/user-attachments/assets/c43025a6-4387-4d91-89ec-434bc74f4557" />
+
+<img width="4284" height="5712" alt="IMG_2080 (1)" src="https://github.com/user-attachments/assets/bb72bd42-db8c-477d-8aeb-f20f65f17dca" />
+
+<img width="4284" height="5712" alt="IMG_2081 (1)" src="https://github.com/user-attachments/assets/0a46a7bb-e3d2-4618-a89d-cf1e960e1eac" />
+
+Video:
+
+https://github.com/user-attachments/assets/64bdc857-9e52-4a2d-be55-e79868a7d192
+
+
+
