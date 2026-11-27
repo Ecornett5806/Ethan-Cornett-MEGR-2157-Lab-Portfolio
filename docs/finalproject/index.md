@@ -183,8 +183,7 @@ I plan to manufacture the base first and measure its actual openings using calip
 After cutting the bars, I will test their fit to ensure they slide into the base without excessive force while remaining secure enough to support jewelry. If necessary, I will adjust the dimensions before manufacturing the final components.
 
 ## 6. Video Presentation
-
-https://github.com/user-attachments/assets/046c3d3e-090f-4d60-8dd3-3d0c0af2cda9
+<video controls width="320" src="https://github.com/user-attachments/assets/046c3d3e-090f-4d60-8dd3-3d0c0af2cda9"></video>
 
 ## Part 2
 
