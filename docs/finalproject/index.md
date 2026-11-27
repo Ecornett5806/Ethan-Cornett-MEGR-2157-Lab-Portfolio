@@ -200,11 +200,15 @@ Feedback worksheet:
 
 I used the feedback from my peers to make two improvements to my design. First, I reduced the diameter of the holes to improve the fit of the jewelry components. Second, I moved the necklace and bracelet holders from the sides to the back of the structure. This change makes the part easier to orient and manufacture using the FDM 3D printer while maintaining the functionality of the holders. I also made a small holder for the small card that I printed my sisters innitals on it for some estetic changes:
 
-Parametrically designed/ Relation:
+## Parametrically designed/ Relation:
 
 <img width="1354" height="1464" alt="image" src="https://github.com/user-attachments/assets/bec65960-2048-449c-a73e-9422d28c6679" />
 
-CAD process and Final CAD:
+## Slides for precentation link:
+
+https://docs.google.com/presentation/d/1LATkkcpoEs_-S6OwmjUwUL5k_IfIuV-pmoLl_uVOpyY/edit?usp=sharing
+
+## CAD process and Final CAD:
 
 First I made the base that the part is gonna stand on:
 
